@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 33% 98%;
+    --foreground: 220 45% 18%;
+
+    --card: 220 25% 95%;
+    --card-foreground: 220 45% 18%;
+
+    --popover: 220 25% 95%;
+    --popover-foreground: 220 45% 18%;
+
+    --primary: 215 80% 38%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 25% 88%;
+    --secondary-foreground: 220 45% 18%;
+
+    --muted: 220 20% 90%;
+    --muted-foreground: 220 25% 40%;
+
+    --accent: 215 70% 45%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 85% 45%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 25% 86%;
+    --input: 220 25% 86%;
+    --ring: 215 80% 38%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 215 35% 95%;
+    --sidebar-foreground: 220 45% 18%;
+    --sidebar-primary: 215 80% 38%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 215 30% 90%;
+    --sidebar-accent-foreground: 220 45% 18%;
+    --sidebar-border: 215 25% 85%;
+    --sidebar-ring: 215 80% 38%;
+
+    /* Custom colors for critical tickets */
+    --critical-card: 0 85% 97%;
+    --critical-border: 0 80% 60%;
+    --critical-text: 0 85% 35%;
+  }
+
+  .dark {
+    --background: 225 30% 9%;
+    --foreground: 0 0% 100%;
+
+    --card: 225 30% 11%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 225 30% 11%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 215 80% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 225 25% 16%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 225 25% 16%;
+    --muted-foreground: 210 20% 80%;
+
+    --accent: 215 70% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 225 25% 18%;
+    --input: 225 25% 18%;
+    --ring: 215 80% 45%;
+
+    --sidebar-background: 225 35% 7%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 215 80% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 225 25% 12%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 225 25% 14%;
+    --sidebar-ring: 215 80% 45%;
+
+    /* Custom colors for critical tickets */
+    --critical-card: 0 45% 12%;
+    --critical-border: 0 70% 35%;
+    --critical-text: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
